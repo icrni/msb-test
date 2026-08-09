@@ -1,0 +1,21 @@
+{
+  "name": "rl-protect-report",
+  "version": "1.0.0",
+  "description": "Converts an rl-protect JSON report into a structured Markdown document with per-package findings, vulnerability tables, and a prioritized version update plan.",
+  "author": {
+    "name": "ReversingLabs",
+    "email": "secure.software@reversinglabs.com",
+    "url": "https://www.reversinglabs.com"
+  },
+  "homepage": "https://github.com/ReversingLabs/rl-protect-skills",
+  "repository": "https://github.com/ReversingLabs/rl-protect-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "security",
+    "vulnerabilities",
+    "malware",
+    "cve",
+    "reporting"
+  ]
+}
